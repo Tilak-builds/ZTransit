@@ -1,11 +1,12 @@
+
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "framework": "vite",
   "rewrites": [
     {
-      "source": "/api/(.*)",
-      "destination": "https://ztransit-backend.onrender.com"
+      "source": "/api/:path*",
+      "destination": "https://ztransit-backend.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",

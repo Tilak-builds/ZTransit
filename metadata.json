@@ -1,0 +1,6 @@
+{
+  "name": "ZTransit",
+  "description": "One Nation. Every Journey. One Platform. Pan-India public transportation discovery, GTFS route planning, and bus ticket booking platform across all 28 states and 8 union territories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

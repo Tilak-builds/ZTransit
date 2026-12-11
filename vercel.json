@@ -5,7 +5,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://ztransit-api.onrender.com/api/$1"
+      "destination": "https://ztransit-backend.onrender.com"
     },
     {
       "source": "/(.*)",

@@ -6,7 +6,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://ztransit-backend.onrender.com/api/:path*"
+      "destination": "https://ztransit-node-backend.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",

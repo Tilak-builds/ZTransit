@@ -1,3 +1,4 @@
+
 """ZTransit Pan-India FastAPI Production Backend Blueprint (Render + Supabase)."""
 
 import csv
@@ -31,6 +32,18 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+# ROOT ENDPOINT
+@app.get("/")
+async def root() -> Dict[str, str]:
+    return {
+        "status": "success",
+        "service": "ZTransit Backend API",
+        "message": "Backend is running successfully",
+        "documentation": "/docs",
+        "health_check": "/api/health",
+    }
 
 
 class GtfsParsePayload(BaseModel):

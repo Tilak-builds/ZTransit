@@ -159,3 +159,9 @@ async def razorpay_webhook(
         raise HTTPException(status_code=400, detail="Invalid webhook signature.")
 
     return {"received": True}
+if __name__ == "__main__":
+    uvicorn.run(
+        app,
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", 10000)),
+    )
